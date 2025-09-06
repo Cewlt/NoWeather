@@ -1,0 +1,6 @@
+# In which worlds should weather be disabled?
+# NoWeather will only cancel weather for THESE worlds
+worlds:
+  - "world"
+  - "world_nether"
+  - "custom_world"

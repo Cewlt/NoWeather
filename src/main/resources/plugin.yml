@@ -1,0 +1,4 @@
+name: NoWeather
+version: '1.0'
+main: me.colt.noWeather.NoWeather
+api-version: '1.21'
